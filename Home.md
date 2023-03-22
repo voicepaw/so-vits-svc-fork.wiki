@@ -1,8 +1,32 @@
 Welcome to the so-vits-svc-fork wiki!
 
-- Debugging realtime inference on YouTube, etc. with RTX Voice
-  - Windows: `Speakers (NVidia RTX Voice)`
-  - RTX Voice Input: `(Default Device)`
-  - RTX Voice Output: `CABLE Input (VB-Audio Virtual Cable)
-  - so-vits-svc-fork GUI Input: `CABLE Output (VB-Audio Virtual Cable)
-  - so-vits-svc-fork GUI Output: `(your device)`
+## Creating a virtual environment
+
+Windows:
+
+```shell
+py -3.10 -m venv venv
+venv\Scripts\activate
+```
+
+Linux/MacOS:
+
+```shell
+python3.10 -m venv venv
+source venv/bin/activate
+```
+
+Anaconda:
+
+```shell
+conda create -n so-vits-svc-fork python=3.10 pip
+conda activate so-vits-svc-fork
+```
+
+## Debugging realtime inference on YouTube, etc. with RTX Voice
+
+- Windows: `Speakers (NVidia RTX Voice)`
+- RTX Voice Input: `(Default Device)`
+- RTX Voice Output: `CABLE Input (VB-Audio Virtual Cable)
+- so-vits-svc-fork GUI Input: `CABLE Output (VB-Audio Virtual Cable)
+- so-vits-svc-fork GUI Output: `(your device)`
