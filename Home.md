@@ -23,7 +23,7 @@ conda create -n so-vits-svc-fork python=3.10 pip
 conda activate so-vits-svc-fork
 ```
 
-Installing without creating a virtual environment may cause a PermissionError if Python is installed in Program Files, etc.
+Installing without creating a virtual environment may cause a `PermissionError` if Python is installed in Program Files, etc.
 
 ## Debugging realtime inference on YouTube, etc. with RTX Voice
 
