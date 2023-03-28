@@ -25,6 +25,11 @@ conda activate so-vits-svc-fork
 
 Installing without creating a virtual environment may cause a `PermissionError` if Python is installed in Program Files, etc.
 
+## FP16 Inference
+
+FP16 inference may be possible by adding "half" to the model name. This may be useful when using RTX4000 or later.
+https://timdettmers.com/2023/01/30/which-gpu-for-deep-learning/
+
 ## Debugging realtime inference on YouTube, etc. with RTX Voice
 
 - Windows: `Speakers (NVidia RTX Voice)`
