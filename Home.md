@@ -31,9 +31,9 @@ Installing without creating a virtual environment may cause a `PermissionError` 
   <tbody>
     <tr>
       <td class="" style="width: 54px; height: 18.75px;">Name</td>
-      <td class="" style="width: 54px; height: 18.75px;">fp32</td>
-      <td class="" style="width: 54px; height: 18.75px;">fp16</td>
-      <td class="" style="width: 54px; height: 18.75px;">VRAM</td>
+      <td class="" style="width: 54px; height: 18.75px;">fp32 (TFLOPS)</td>
+      <td class="" style="width: 54px; height: 18.75px;">fp16 (TFLOPS)</td>
+      <td class="" style="width: 54px; height: 18.75px;">VRAM (GB)</td>
     </tr>
     <tr>
       <td class="" style="width: 54px; height: 18.75px;">T4</td>
