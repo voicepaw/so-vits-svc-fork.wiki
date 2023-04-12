@@ -25,6 +25,97 @@ conda activate so-vits-svc-fork
 
 Installing without creating a virtual environment may cause a `PermissionError` if Python is installed in Program Files, etc.
 
+## GPU Specs
+
+<table cellspacing="0" style="border-collapse: collapse;">
+  <tbody>
+    <tr>
+      <td class="" style="width: 54px; height: 18.75px;">Name</td>
+      <td class="" style="width: 54px; height: 18.75px;">fp32</td>
+      <td class="" style="width: 54px; height: 18.75px;">fp16</td>
+      <td class="" style="width: 54px; height: 18.75px;">VRAM</td>
+    </tr>
+    <tr>
+      <td class="" style="width: 54px; height: 18.75px;">T4</td>
+      <td class="" style="width: 54px; height: 18.75px;">8.141</td>
+      <td class="" style="width: 54px; height: 18.75px;">65.13</td>
+      <td class="" style="width: 54px; height: 18.75px;">16</td>
+    </tr>
+    <tr>
+      <td class="" style="width: 54px; height: 18.75px;">P100</td>
+      <td class="" style="width: 54px; height: 18.75px;">9.626</td>
+      <td class="" style="width: 54px; height: 18.75px;">19.05</td>
+      <td class="" style="width: 54px; height: 18.75px;">16</td>
+    </tr>
+    <tr>
+      <td class="" style="width: 54px; height: 18.75px;">P4000</td>
+      <td class="" style="width: 54px; height: 18.75px;">5.304</td>
+      <td class="" style="width: 54px; height: 18.75px;">0.08288</td>
+      <td class="" style="width: 54px; height: 18.75px;">8</td>
+    </tr>
+    <tr>
+      <td class="" style="width: 54px; height: 18.75px;">P5000</td>
+      <td class="" style="width: 54px; height: 18.75px;">8.873</td>
+      <td class="" style="width: 54px; height: 18.75px;">0.1386</td>
+      <td class="" style="width: 54px; height: 18.75px;">16</td>
+    </tr>
+    <tr>
+      <td class="" style="width: 54px; height: 18.75px;">P6000</td>
+      <td class="" style="width: 54px; height: 18.75px;">12.63</td>
+      <td class="" style="width: 54px; height: 18.75px;">0.1974</td>
+      <td class="" style="width: 54px; height: 18.75px;">24</td>
+    </tr>
+    <tr>
+      <td class="" style="width: 54px; height: 18.75px;">V100 PCIe</td>
+      <td class="" style="width: 54px; height: 18.75px;">14.13</td>
+      <td class="" style="width: 54px; height: 18.75px;">28.26</td>
+      <td class="" style="width: 54px; height: 18.75px;">16/32</td>
+    </tr>
+    <tr>
+      <td class="" style="width: 54px; height: 18.75px;">V100 SXM2</td>
+      <td class="" style="width: 54px; height: 18.75px;">15.67</td>
+      <td class="" style="width: 54px; height: 18.75px;">31.33</td>
+      <td class="" style="width: 54px; height: 18.75px;">16/32</td>
+    </tr>
+    <tr>
+      <td class="" style="width: 54px; height: 18.75px;">RTX4000</td>
+      <td class="" style="width: 54px; height: 18.75px;">7.119</td>
+      <td class="" style="width: 54px; height: 18.75px;">14.24</td>
+      <td class="" style="width: 54px; height: 18.75px;">8</td>
+    </tr>
+    <tr>
+      <td class="" style="width: 54px; height: 18.75px;">RTX5000</td>
+      <td class="" style="width: 54px; height: 18.75px;">11.15</td>
+      <td class="" style="width: 54px; height: 18.75px;">22.3</td>
+      <td class="" style="width: 54px; height: 18.75px;">16</td>
+    </tr>
+    <tr>
+      <td class="" style="width: 54px; height: 18.75px;">A4000</td>
+      <td class="" style="width: 54px; height: 18.75px;">19.17</td>
+      <td class="" style="width: 54px; height: 18.75px;">19.17</td>
+      <td class="" style="width: 54px; height: 18.75px;">16</td>
+    </tr>
+    <tr>
+      <td class="" style="width: 54px; height: 18.75px;">A5000</td>
+      <td class="" style="width: 54px; height: 18.75px;">27.77</td>
+      <td class="" style="width: 54px; height: 18.75px;">27.77</td>
+      <td class="" style="width: 54px; height: 18.75px;">24</td>
+    </tr>
+    <tr>
+      <td class="" style="width: 54px; height: 18.75px;">A6000</td>
+      <td class="" style="width: 54px; height: 18.75px;">38.71</td>
+      <td class="" style="width: 54px; height: 18.75px;">38.71</td>
+      <td class="" style="width: 54px; height: 18.75px;">48</td>
+    </tr>
+    <tr>
+      <td class="" style="width: 54px; height: 18.75px;">A100 PCIe/SXM4</td>
+      <td class="" style="width: 54px; height: 18.75px;">19.49</td>
+      <td class="" style="width: 54px; height: 18.75px;">77.97</td>
+      <td class="" style="width: 54px; height: 18.75px;">40/80</td>
+    </tr>
+  </tbody>
+</table>
+
 
 
 ## Debugging realtime inference on YouTube, etc. with RTX Voice
