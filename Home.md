@@ -116,7 +116,8 @@ Installing without creating a virtual environment may cause a `PermissionError` 
   </tbody>
 </table>
 
-
+<img src="https://user-images.githubusercontent.com/55338215/228223591-d4f732d5-8b45-4d1a-b348-632f484cb6d9.png" style="filter: invert(100%);"/>
+Citing [The Best GPUs for Deep Learning in 2023 — An In\-depth Analysis](https://timdettmers.com/2023/01/30/which-gpu-for-deep-learning/#) https://timdettmers.com/2023/01/30/which-gpu-for-deep-learning/#, viewed 2023/03/28
 
 ## Debugging realtime inference on YouTube, etc. with RTX Voice
 
