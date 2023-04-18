@@ -35,7 +35,8 @@ Changing the `model` parameter may reset some or all of the weights. The current
 
 The `ssl_dim` is the number of input channels, and the correct number of output channels for the officially trained `ContentVec` model is 768, but after applying final_proj it is 256.
 
-I lack understanding about this model and need to study more basics ....
+Lacking understanding about this model and need to study more basics .... I shouldn't waste my time at the computer working on these too unimportant bugs...
+
 ## GPU Specs
 
 <table cellspacing="0" style="border-collapse: collapse;">
