@@ -27,7 +27,7 @@ Installing without creating a virtual environment may cause a `PermissionError` 
 
 ## Hyperparameter Tuning
 
-Most parameters have not been changed from those in [VITS](https://github.com/jaywalnut310/vits) and are "empirical" (or left alone).
+Most parameters have not been changed from those in [VITS](https://github.com/jaywalnut310/vits).
 
 Changing the `train` parameter basically will not cause the need to reset the model; changing LR, etc. may improve the training speed. The `segment_size` parameter is the length of the audio and the tensor to be passed to the decoder, and increasing it may increase the training speed of the decoder, but may not make much difference in terms of increased VRAM usage.
 
