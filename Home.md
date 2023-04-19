@@ -29,7 +29,7 @@ Installing without creating a virtual environment may cause a `PermissionError` 
 
 Most parameters have not been changed from those in [VITS](https://github.com/jaywalnut310/vits) and seems to be "empirical" ~(or left alone)~.
 
-Changing the `train` parameter basically will not cause the need to reset the model; changing LR, etc. may improve the training speed. The `segment_size` parameter is the length of the audio and the tensor to be passed to the decoder, and increasing it may increase the training speed of the decoder, but may not make much difference in terms of increased VRAM usage.
+Changing the `train` parameter basically will not cause the need to reset the model; changing LR, etc. may improve the training speed. The `segment_size` parameter is the length of the audio and the tensor to be passed to the decoder, and increasing it may increase the training speed of the decoder, but may not make much difference because of increased VRAM usage.
 
 Changing the `model` parameter may reset some or all of the weights. The current model may be too large for one speaker or may not.
 
