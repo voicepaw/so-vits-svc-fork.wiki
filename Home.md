@@ -53,11 +53,11 @@ Lacking understanding about this model and need to study more basics .... I shou
 Note that these trained models differ in some training hyperparameters, so this is not an exact comparison.
 Training was conducted using the same initial weights. Weights that did not match the size were reset. The dataset contains 150 audio files.
 
-NSF-Hifi-GAN Generator, ~1.3?k epochs, 192/768 channels
+[NSF](https://nii-yamagishilab.github.io/samples-nsf/)-[Hifi-GAN](https://github.com/jik876/hifi-gan) Generator, ~1.3?k epochs, 192/768 channels
 
 https://user-images.githubusercontent.com/55338215/233058257-70504ccb-7fed-4850-890c-8da63c2bc965.mp4
 
-MS-iSTFT Generator, 29.4k epochs, 192/768 channels (somehow has noise)
+[MS-iSTFT](https://github.com/MasayaKawamura/MB-iSTFT-VITS) Generator, 29.4k epochs, 192/768 channels (somehow has noise)
 
 https://user-images.githubusercontent.com/55338215/233056462-2b168ae9-5958-4239-9c56-7e202b5b18b2.mp4
 
