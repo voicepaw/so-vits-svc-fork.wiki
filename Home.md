@@ -172,7 +172,7 @@ Citing [The Best GPUs for Deep Learning in 2023 — An In\-depth Analysis](https
 
 [wookayin/gpustat: 📊 A simple command\-line utility for querying and monitoring GPU status](https://github.com/wookayin/gpustat).
 
-## Debugging realtime inference on YouTube, etc. with RTX Voice
+## Debugging realtime inference on YouTube, etc. with [RTX Voice](https://www.nvidia.com/en-us/geforce/guides/nvidia-rtx-voice-setup-guide/)
 
 - Windows: `Speakers (NVidia RTX Voice)`
 - RTX Voice Input: `(Default Device)`
