@@ -41,7 +41,7 @@ This repository may be becoming more outdated day by day. It is a good idea to t
 
 ~We have tried to implement some of these, but it was too difficult. ([#340](https://github.com/voicepaw/so-vits-svc-fork/pull/340))~
 
-If you are thinking of creating a speech synthesis repository, please take a look at this repository and fish-diffusion's PytorchLightning implementation to write beautiful code that would increase code reusability and make everyone happy. Also, if you like this template, you can see [34j/pypackage\-template\-fork](https://github.com/34j/pypackage-template-fork).
+If you are thinking of creating a speech synthesis repository, please take a look at this repository and fish-diffusion's [Pytorch Lightning](https://github.com/Lightning-AI/lightning) implementation to write beautiful code that would increase code reusability and make everyone happy. Also, if you like this template, you can see [34j/pypackage\-template\-fork](https://github.com/34j/pypackage-template-fork).
 
 ## Hyperparameter Tuning
 
