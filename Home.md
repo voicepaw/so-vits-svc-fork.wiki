@@ -25,6 +25,17 @@ conda activate so-vits-svc-fork
 
 Installing without creating a virtual environment may cause a `PermissionError` if Python is installed in Program Files, etc.
 
+## Alternatives
+
+This repository may be becoming more outdated day by day. It is a good idea to try your hand at other projects.
+
+- [liujing04/Retrieval\-based\-Voice\-Conversion\-WebUI](https://github.com/liujing04/Retrieval-based-Voice-Conversion-WebUI), [ddPn08/rvc\-webui](https://github.com/ddPn08/rvc-webui) Hyperparameters and model size are almost the **same**, but additional features have been implemented in inference to reduce speaker information leakage.
+- [PlayVoice/so\-vits\-svc\-5\.0](https://github.com/PlayVoice/so-vits-svc-5.0) Again, all parts (decoder, feature extractor etc.) were changed.
+- [PlayVoice/lora\-svc](https://github.com/PlayVoice/lora-svc) ?
+- [yxlllc/DDSP\-SVC](https://github.com/yxlllc/DDSP-SVC) High speed audio conversion with DDSP vocoder.
+- [fishaudio/fish\-diffusion](https://github.com/fishaudio/fish-diffusion) HifiSinger and DiffSinger are elaborately implemented.
+
+
 ## Hyperparameter Tuning
 
 Most parameters have not been changed from those in [VITS](https://github.com/jaywalnut310/vits) and seems to be "empirical" ~(or left alone)~.
