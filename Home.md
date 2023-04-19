@@ -41,6 +41,8 @@ This repository may be becoming more outdated day by day. It is a good idea to t
 
 ~We have tried to implement some of these, but it was too difficult. ([#340](https://github.com/voicepaw/so-vits-svc-fork/pull/340))~
 
+If you are thinking of creating a speech synthesis repository, please take a look at this repository and fish-diffusion's PytorchLightning implementation to write beautiful code that would increase code reusability and make everyone happy.
+
 ## Hyperparameter Tuning
 
 Most parameters have not been changed from those in [VITS](https://github.com/jaywalnut310/vits) and seems to be "empirical" ~(or left alone)~.
