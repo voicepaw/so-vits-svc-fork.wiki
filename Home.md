@@ -35,7 +35,7 @@ This repository may be becoming more outdated day by day. It is a good idea to t
 - [yxlllc/DDSP\-SVC](https://github.com/yxlllc/DDSP-SVC) High speed audio conversion with [DDSP](https://github.com/magenta/ddsp) vocoder.
 - [fishaudio/fish\-diffusion](https://github.com/fishaudio/fish-diffusion) [HiFiSinger](https://github.com/CODEJIN/HiFiSinger) and [DiffSinger](https://github.com/MoonInTheRiver/DiffSinger) are elaborately implemented.
 
-We have tried to implement some of these, but it was too difficult. ([#340](https://github.com/voicepaw/so-vits-svc-fork/pull/340))
+~We have tried to implement some of these, but it was too difficult. ([#340](https://github.com/voicepaw/so-vits-svc-fork/pull/340))~
 
 ## Hyperparameter Tuning
 
