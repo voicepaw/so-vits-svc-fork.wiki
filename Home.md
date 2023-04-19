@@ -31,7 +31,7 @@ Most parameters have not been changed from those in [VITS](https://github.com/ja
 
 Changing the `train` parameter basically will not cause the need to reset the model; changing LR, etc. may improve the training speed. The `segment_size` parameter is the length of the audio and the tensor to be passed to the decoder, and increasing it may increase the training speed of the decoder, but may not make much difference because of increased VRAM usage.
 
-Changing the `model` parameter may reset some or all of the weights. The current model may be too large for one speaker or may not.
+Changing the `model` parameter may reset some or all of the weights. The current model may be too large for one speaker or may not. Simply reducing the number of channels does not seem to be effective. Changing the decoder to `MS-iSTFT-Generator` etc. seems to double the inference speed.
 
 The `ssl_dim` is the number of input channels, and the correct number of output channels for the officially trained `ContentVec` model is 768, but after applying final_proj it is 256.
 
