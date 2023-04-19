@@ -46,7 +46,7 @@ NSF-Hifi-GAN Generator, ~1.3?k epochs, 192/768 channels
 
 https://user-images.githubusercontent.com/55338215/233058257-70504ccb-7fed-4850-890c-8da63c2bc965.mp4
 
-MS-iSTFT Generator, 29.4k epochs (somehow has noise)
+MS-iSTFT Generator, 29.4k epochs, 192/768 channels (somehow has noise)
 
 https://user-images.githubusercontent.com/55338215/233056462-2b168ae9-5958-4239-9c56-7e202b5b18b2.mp4
 
