@@ -27,7 +27,7 @@ Installing without creating a virtual environment may cause a `PermissionError` 
 
 ## Model Structure
 
-Based on VITS, we changed the decoder to NSF-HiFiGAN, changed the input to ContentVec, added a pitch decoder and ContentVec prediction by clustering during inference to reduce input speech leakage, added Conv1d in the input section, and made some other minor changes.
+Based on VITS, the decoder was changed to NSF-HiFiGAN, the input was changed to ContentVec, ContentVec prediction by pitch decoder and clustering during inference was added to reduce input speech leakage, and Conv1d was added to the input section with some changes.
 
 ## Alternatives
 
