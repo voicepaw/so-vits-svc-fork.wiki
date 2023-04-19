@@ -32,8 +32,8 @@ This repository may be becoming more outdated day by day. It is a good idea to t
 - [liujing04/Retrieval\-based\-Voice\-Conversion\-WebUI](https://github.com/liujing04/Retrieval-based-Voice-Conversion-WebUI), [ddPn08/rvc\-webui](https://github.com/ddPn08/rvc-webui) Hyperparameters and model size are almost the **same**, but additional features have been implemented in inference to reduce speaker information leakage. ~It is rumored by some people that training is quite faster than so-vits-svc, but it is doubtful. Conversely, if you feel that the quality is inferior, maybe you are simply lacking in training.~
 - [PlayVoice/so\-vits\-svc\-5\.0](https://github.com/PlayVoice/so-vits-svc-5.0) Again, all parts (decoder, feature extractor etc.) were changed.
 - [PlayVoice/lora\-svc](https://github.com/PlayVoice/lora-svc) Similar to the repository above, but using LoRA.
-- [yxlllc/DDSP\-SVC](https://github.com/yxlllc/DDSP-SVC) High speed audio conversion with DDSP vocoder.
-- [fishaudio/fish\-diffusion](https://github.com/fishaudio/fish-diffusion) HifiSinger and DiffSinger are elaborately implemented.
+- [yxlllc/DDSP\-SVC](https://github.com/yxlllc/DDSP-SVC) High speed audio conversion with [DDSP](https://github.com/magenta/ddsp) vocoder.
+- [fishaudio/fish\-diffusion](https://github.com/fishaudio/fish-diffusion) [HiFiSinger](https://github.com/CODEJIN/HiFiSinger) and [DiffSinger](https://github.com/MoonInTheRiver/DiffSinger) are elaborately implemented.
 
 
 ## Hyperparameter Tuning
