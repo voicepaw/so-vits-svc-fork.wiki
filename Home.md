@@ -51,7 +51,7 @@ Lacking understanding about this model and need to study more basics .... I shou
 ### Samples
 
 Note that these trained models differ in some training hyperparameters, so this is not an exact comparison.
-Training was conducted using the same initial weights. Weights that did not match the size were reset.
+Training was conducted using the same initial weights. Weights that did not match the size were reset. The dataset contains 150 audio files.
 
 NSF-Hifi-GAN Generator, ~1.3?k epochs, 192/768 channels
 
