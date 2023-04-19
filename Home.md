@@ -42,7 +42,7 @@ Lacking understanding about this model and need to study more basics .... I shou
 Note that these trained models differ in some training hyperparameters, so this is not an exact comparison.
 Training was conducted using the same initial weights. Weights that did not match the size were reset.
 
-NSF-Hifi-GAN Generator, ~1.3?k epochs
+NSF-Hifi-GAN Generator, ~1.3?k epochs, 192/768 channels
 
 https://user-images.githubusercontent.com/55338215/233058257-70504ccb-7fed-4850-890c-8da63c2bc965.mp4
 
@@ -50,7 +50,7 @@ MS-iSTFT Generator, 29.4k epochs (somehow has noise)
 
 https://user-images.githubusercontent.com/55338215/233056462-2b168ae9-5958-4239-9c56-7e202b5b18b2.mp4
 
-NSF-Hifi-GAN Generator, 17.4 epochs, 64 channels
+NSF-Hifi-GAN Generator, 17.4 epochs, 32/64 channels
 
 https://user-images.githubusercontent.com/55338215/233056969-f93e557f-8ecf-49e6-9846-78a31d4738c2.mp4
 
