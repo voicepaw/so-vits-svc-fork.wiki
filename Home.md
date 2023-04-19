@@ -25,6 +25,10 @@ conda activate so-vits-svc-fork
 
 Installing without creating a virtual environment may cause a `PermissionError` if Python is installed in Program Files, etc.
 
+## Model Structure
+
+Based on VITS, we changed the decoder to NSF-HiFiGAN, changed the input to ContentVec, added a pitch decoder and ContentVec prediction by clustering during inference to reduce input speech leakage, added Conv1d in the input section, and made some other minor changes.
+
 ## Alternatives
 
 This repository may be becoming more outdated day by day. It is a good idea to try your hand at other projects.
