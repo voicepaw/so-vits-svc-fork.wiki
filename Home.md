@@ -76,94 +76,24 @@ https://user-images.githubusercontent.com/55338215/233056969-f93e557f-8ecf-49e6-
 
 ## GPU Specs
 
-<table cellspacing="0" style="border-collapse: collapse;">
-  <tbody>
-    <tr>
-      <td class="" style="width: 54px; height: 18.75px;">Name</td>
-      <td class="" style="width: 54px; height: 18.75px;">fp32 (TFLOPS)</td>
-      <td class="" style="width: 54px; height: 18.75px;">fp16 (TFLOPS)</td>
-      <td class="" style="width: 54px; height: 18.75px;">VRAM (GB)</td>
-    </tr>
-    <tr>
-      <td class="" style="width: 54px; height: 18.75px;">T4</td>
-      <td class="" style="width: 54px; height: 18.75px;">8.141</td>
-      <td class="" style="width: 54px; height: 18.75px;">65.13</td>
-      <td class="" style="width: 54px; height: 18.75px;">16</td>
-    </tr>
-    <tr>
-      <td class="" style="width: 54px; height: 18.75px;">P100</td>
-      <td class="" style="width: 54px; height: 18.75px;">9.626</td>
-      <td class="" style="width: 54px; height: 18.75px;">19.05</td>
-      <td class="" style="width: 54px; height: 18.75px;">16</td>
-    </tr>
-    <tr>
-      <td class="" style="width: 54px; height: 18.75px;">P4000</td>
-      <td class="" style="width: 54px; height: 18.75px;">5.304</td>
-      <td class="" style="width: 54px; height: 18.75px;">0.08288</td>
-      <td class="" style="width: 54px; height: 18.75px;">8</td>
-    </tr>
-    <tr>
-      <td class="" style="width: 54px; height: 18.75px;">P5000</td>
-      <td class="" style="width: 54px; height: 18.75px;">8.873</td>
-      <td class="" style="width: 54px; height: 18.75px;">0.1386</td>
-      <td class="" style="width: 54px; height: 18.75px;">16</td>
-    </tr>
-    <tr>
-      <td class="" style="width: 54px; height: 18.75px;">P6000</td>
-      <td class="" style="width: 54px; height: 18.75px;">12.63</td>
-      <td class="" style="width: 54px; height: 18.75px;">0.1974</td>
-      <td class="" style="width: 54px; height: 18.75px;">24</td>
-    </tr>
-    <tr>
-      <td class="" style="width: 54px; height: 18.75px;">V100 PCIe</td>
-      <td class="" style="width: 54px; height: 18.75px;">14.13</td>
-      <td class="" style="width: 54px; height: 18.75px;">28.26</td>
-      <td class="" style="width: 54px; height: 18.75px;">16/32</td>
-    </tr>
-    <tr>
-      <td class="" style="width: 54px; height: 18.75px;">V100 SXM2</td>
-      <td class="" style="width: 54px; height: 18.75px;">15.67</td>
-      <td class="" style="width: 54px; height: 18.75px;">31.33</td>
-      <td class="" style="width: 54px; height: 18.75px;">16/32</td>
-    </tr>
-    <tr>
-      <td class="" style="width: 54px; height: 18.75px;">RTX4000</td>
-      <td class="" style="width: 54px; height: 18.75px;">7.119</td>
-      <td class="" style="width: 54px; height: 18.75px;">14.24</td>
-      <td class="" style="width: 54px; height: 18.75px;">8</td>
-    </tr>
-    <tr>
-      <td class="" style="width: 54px; height: 18.75px;">RTX5000</td>
-      <td class="" style="width: 54px; height: 18.75px;">11.15</td>
-      <td class="" style="width: 54px; height: 18.75px;">22.3</td>
-      <td class="" style="width: 54px; height: 18.75px;">16</td>
-    </tr>
-    <tr>
-      <td class="" style="width: 54px; height: 18.75px;">A4000</td>
-      <td class="" style="width: 54px; height: 18.75px;">19.17</td>
-      <td class="" style="width: 54px; height: 18.75px;">19.17</td>
-      <td class="" style="width: 54px; height: 18.75px;">16</td>
-    </tr>
-    <tr>
-      <td class="" style="width: 54px; height: 18.75px;">A5000</td>
-      <td class="" style="width: 54px; height: 18.75px;">27.77</td>
-      <td class="" style="width: 54px; height: 18.75px;">27.77</td>
-      <td class="" style="width: 54px; height: 18.75px;">24</td>
-    </tr>
-    <tr>
-      <td class="" style="width: 54px; height: 18.75px;">A6000</td>
-      <td class="" style="width: 54px; height: 18.75px;">38.71</td>
-      <td class="" style="width: 54px; height: 18.75px;">38.71</td>
-      <td class="" style="width: 54px; height: 18.75px;">48</td>
-    </tr>
-    <tr>
-      <td class="" style="width: 54px; height: 18.75px;">A100 PCIe/SXM4</td>
-      <td class="" style="width: 54px; height: 18.75px;">19.49</td>
-      <td class="" style="width: 54px; height: 18.75px;">77.97</td>
-      <td class="" style="width: 54px; height: 18.75px;">40/80</td>
-    </tr>
-  </tbody>
-</table>
+| Name           | fp32 (TFLOPS) | fp16 (TFLOPS) | VRAM (GB) |
+|----------------|---------------|---------------|-----------|
+| T4             | 8.141         | 65.13         | 16        |
+| P100           | 9.626         | 19.05         | 16        |
+| P4000          | 5.304         | 0.08288       | 8         |
+| P5000          | 8.873         | 0.1386        | 16        |
+| P6000          | 12.63         | 0.1974        | 24        |
+| V100 PCIe      | 14.13         | 28.26         | 16/32     |
+| V100 SXM2      | 15.67         | 31.33         | 16/32     |
+| RTX4000        | 7.119         | 14.24         | 8         |
+| RTX5000        | 11.15         | 22.3          | 16        |
+| A4000          | 19.17         | 19.17         | 16        |
+| A5000          | 27.77         | 27.77         | 24        |
+| A6000          | 38.71         | 38.71         | 48        |
+| A100 PCIe/SXM4 | 19.49         | 77.97         | 40/80     |
+| RTX 3090       | 35.58         | 35.58         | 24        |
+| RTX 4090       | 82.58         | 82.58         | 24        |
+| RX 7900 XTX    | 122.8         | 61.42         | 24        |
 
 <img src="https://user-images.githubusercontent.com/55338215/228223591-d4f732d5-8b45-4d1a-b348-632f484cb6d9.png" style="filter: invert(100%);"/>
 Citing [The Best GPUs for Deep Learning in 2023 — An In\-depth Analysis](https://timdettmers.com/2023/01/30/which-gpu-for-deep-learning/#) https://timdettmers.com/2023/01/30/which-gpu-for-deep-learning/#, viewed 2023/03/28
