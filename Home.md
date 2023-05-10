@@ -93,7 +93,7 @@ https://user-images.githubusercontent.com/55338215/233056969-f93e557f-8ecf-49e6-
 | A100 PCIe/SXM4 | 19.49         | 77.97         | 40/80     |
 | RTX 3090       | 35.58         | 35.58         | 24        |
 | RTX 4090       | 82.58         | 82.58         | 24        |
-| RX 7900 XTX    | 122.8         | 61.42         | 24        |
+| RX 7900 XTX    | 61.42         | 122.8         | 24        |
 
 <img src="https://user-images.githubusercontent.com/55338215/228223591-d4f732d5-8b45-4d1a-b348-632f484cb6d9.png" style="filter: invert(100%);"/>
 Citing [The Best GPUs for Deep Learning in 2023 — An In\-depth Analysis](https://timdettmers.com/2023/01/30/which-gpu-for-deep-learning/#) https://timdettmers.com/2023/01/30/which-gpu-for-deep-learning/#, viewed 2023/03/28
